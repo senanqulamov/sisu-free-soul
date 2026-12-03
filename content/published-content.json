@@ -533,7 +533,7 @@
     {
       "slug": "new-1796302480047",
       "title": "New item",
-      "visible": false,
+      "visible": true,
       "name": "Sən yaxşı insan deyilsən...",
       "body": [
         "Sən yaxşı insan deyilsən...",
@@ -674,7 +674,8 @@
         "Yaşadığımız cəmiyyət?",
         "Yoxsa...",
         "Səbinənin özü?"
-      ]
+      ],
+      "featured": true
     }
   ],
   "videos": [
