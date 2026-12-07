@@ -16,7 +16,7 @@ export function validateContent(value: unknown): value is SiteContent {
   const collections = [content.podcasts, content.journal, content.stories, content.videos]
   const safeSlug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
   if (collections.some((items) => items.some((item) => !safeSlug.test(item.slug)) || new Set(items.map((item) => item.slug)).size !== items.length)) return false
-  return urls.every((url) => safeUrl.test(url) || safePath.test(url))
+  return urls.every((url) => url === '' || safeUrl.test(url) || safePath.test(url))
 }
 
 function collectUrls(content: SiteContent) {
