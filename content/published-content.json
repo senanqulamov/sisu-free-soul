@@ -535,11 +535,10 @@
     },
     {
       "slug": "new-1796302480047",
-      "title": "New item",
+      "title": "Sən yaxşı insan deyilsən...",
       "visible": true,
       "name": "Sən yaxşı insan deyilsən...",
       "body": [
-        "Sən yaxşı insan deyilsən...",
         "Yeni ilin ilk günü idi. Səbinə kiçik bir kafedə oturub geridə qoyduğu illəri düşünürdü. Amma bu dəfə sadəcə bir ili yola salmamışdı. Həyatı boyunca “mən” dediyi nə vardısa, hamısını sevgi ilə geridə qoymağa qərar vermişdi.",
         "Bundan sonra diqqətini işinə, arzularına və məqsədlərinə yönəltmək istəyirdi. Bir zamanlar özünü “münasibət insanı” kimi təsvir edən, paylaşaraq çoxalmağı sevən Səbinə bu dəfə yeni münasibətlərə və dostluqlara yer ayırmaq fikrində deyildi. Artıq bir müddət yalnız özü üçün yaşamaq istəyirdi.",
         "Keçmişin ağrılarını, xəyal qırıqlıqlarını, sevgilərini və ümidlərini — yaxşı və ya pis, bütün xatirələrini ilin son günü hazırladığı kiçik bir qutuya qoyub kilidləmişdi.",
@@ -557,6 +556,7 @@
         "Axşam yeməyi zamanı Səbinə qarşısındakı adamı seyr edirdi.",
         "Kaş onu sevə biləydim... Bəlkə də həyatım daha asan olardı.",
         "Bu düşüncə onu keçmişə apardı.",
+        "",
         "Bir neçə gün əvvəl...",
         "Səbinənin doğum günü idi. Doğum günləri onun üçün həmişə xüsusi məna daşımışdı. Son dörd ildə təkrarladığı özünəməxsus bir ritualı vardı: geridə qoyduğu ili dəyərləndirmək, qarşıdakı ili planlaşdırmaq, qazandıqlarını, itirdiklərini, öyrəndiklərini, doğru və yanlışlarını gözdən keçirmək.",
         "Bu vərdişə başlayanda hələ evli idi. Günlər, aylar bir-birini əvəz etdikcə həyatının necə keçib getdiyini görmüşdü. Amma o zaman yaşamırdı. Günləri məsuliyyətlərini yerinə yetirməklə və nəzarətçi həyat yoldaşının davranışlarına uyğunlaşmaqla keçirdi.",
@@ -622,6 +622,7 @@
         "“Məncə, biz ayrılmalıyıq. Bunun bir mənası yoxdur. Bu münasibət istədiyimiz yerə doğru getmir. Sən çox dəyərlisən, amma verdiyin sevginin və diqqətin qarşılığına layiqsən. Mən onu sənə verə bilmirəm.”",
         "Şotlara dalmışkən saatın neçə olduğunu belə unudan Səbinə gecə saat ikinin olduğunu görəndə mesajına cavab gözləmədi. Fərid yəqin ki, çoxdan evinə qayıtmış və yatmışdı.",
         "Dərin nəfəs aldı. Bitdi. Boşanmadan sonra qurmağa çalışdığı ilk münasibəti də beləcə bitdi. Bunun üçün bir şot da lazım idi.",
+        "",
         "Səhərə yaxın Səbinə rəfiqəsi və onun dostu ilə bardan çıxmağa hazırlaşırdı. Tam qapıdan çıxarkən Aydını yenə qarşısında gördü. Nəfəsini boynunun arxasında hiss etdi.",
         "— Mesaj gözləyirəm, — dedi Aydın.",
         "Bu dəfə Səbinə gülümsədi və getdi. Evdə özünü yatağa atan kimi yuxuya getdi. Yarım saat sonra qəfil oyandı. Özünü hələ də sərxoş hiss edirdi. Paltarını dəyişdi, üzünü yudu və Aydınla yarımçıq qalan söhbətlərini xatırladı.",
@@ -676,7 +677,8 @@
         "Dövlətin qoyduğu qanunlar?",
         "Yaşadığımız cəmiyyət?",
         "Yoxsa...",
-        "Səbinənin özü?"
+        "Səbinənin özü?",
+        ""
       ],
       "featured": true
     }
