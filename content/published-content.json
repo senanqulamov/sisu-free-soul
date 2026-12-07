@@ -418,6 +418,7 @@
       "visible": true,
       "body": [
         "Ağ paltar",
+        "",
         "Dünən axşam Mələk evə həmişəkindən gec gəlmişdi. Azadla birlikdə dəvət olunduqları ad günü məclisi üçün hədiyyə almalı idi. Bunun üçün ən uyğun vaxt yalnız işdən sonra idi. Azadın ona niyə bu qədər əsəbiləşdiyini heç cür anlaya bilmirdi. Mübahisəni beynində dönə-dönə götür-qoy edirdi. Çox kədərli və yorğun idi. Çünki Azadla mübahisə etmək cəhənnəm əzabı kimi idi.",
         "Bəzən düşünürdü: Azad həmişə belə kinli və təkəbbürlü olmuşdu, sadəcə Mələk bunu heç vaxt görməmişdi? Yoxsa sonradan dəyişmişdi? Hər dəfə sevgili olduqları illər yadına düşəndə, iki illik münasibətləri ərzində heç vaxt mübahisə etmədiklərini xatırlayırdı. Bəs o illərdə həqiqətən hər şey bu qədər gözəl idimi? Yoxsa Mələyin o zaman görə bilmədiyi nələrsə vardı? Hələlik isə nə üçün bu vəziyyətə gəldiklərini, bir-birlərindən necə bu qədər uzaqlaşdıqlarını anlaya bilmirdi.",
         "Hadisənin necə başladığını dəqiq xatırlamırdı. Amma necə bitdiyini çox yaxşı bilirdi.",
@@ -525,7 +526,9 @@
         "Qüruru yanında deyildi.",
         "Ləyaqəti də.",
         "...",
-        "Amma çox gözəl idi."
+        "Amma çox gözəl idi.",
+        "",
+        ""
       ],
       "name": "Azad və Mələk",
       "featured": true
