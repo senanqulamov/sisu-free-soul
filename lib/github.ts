@@ -34,3 +34,8 @@ export async function publishAtomic(baseRevision: string, files: { path: string;
   await github(`/git/refs/heads/${encodeURIComponent(c.branch)}`, { method: 'PATCH', body: JSON.stringify({ sha: nextCommit.sha, force: false }), headers: { 'Content-Type': 'application/json' } })
   return nextCommit.sha
 }
+
+export async function getPublishedContentAt(revision: string) {
+  const file = await github(`/contents/content/published-content.json?ref=${encodeURIComponent(revision)}`) as { content: string }
+  return JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
+}
